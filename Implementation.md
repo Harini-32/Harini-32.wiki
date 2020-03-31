@@ -8,12 +8,18 @@
 •	We used commands ‘node app.js’ and ‘node www’ to run the code 
 
 ![image](https://user-images.githubusercontent.com/60243183/78045782-5b013e80-7344-11ea-84eb-4748ea8b5c1d.png)
+•	We page is hosted in the port ‘3000’
 
 ![image](https://user-images.githubusercontent.com/60243183/78045825-65bbd380-7344-11ea-8f54-3081a5e63b70.png)
+•	We can give the book details here
+•	After providing the details, click on submit button to submit the book details.
+
 
 ![image](https://user-images.githubusercontent.com/60243183/78045878-73715900-7344-11ea-8f91-61fde77622e1.png)
+•	After clicking on submit button we will get an option to edit or delete the book
 
 ![image](https://user-images.githubusercontent.com/60243183/78045908-7cfac100-7344-11ea-803a-9557d280b87c.png)
+•	Provided book can be seen in the main page
 
 ![image](https://user-images.githubusercontent.com/60243183/78045938-8a17b000-7344-11ea-9911-8343c7a19e95.png)
 
