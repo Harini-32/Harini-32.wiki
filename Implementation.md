@@ -5,9 +5,7 @@
 ![image](https://user-images.githubusercontent.com/60243183/78045691-40c76080-7344-11ea-81bd-ba8dfd3080d9.png)
 
 ![image](https://user-images.githubusercontent.com/60243183/78045721-4a50c880-7344-11ea-8643-9502e1e0fb10.png)
-
 •	We used commands ‘node app.js’ and ‘node www’ to run the code 
-
 ![image](https://user-images.githubusercontent.com/60243183/78045782-5b013e80-7344-11ea-84eb-4748ea8b5c1d.png)
 
 ![image](https://user-images.githubusercontent.com/60243183/78045825-65bbd380-7344-11ea-8f54-3081a5e63b70.png)
